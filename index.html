@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>TDAH - Informação Completa (Dark Mode)</title>
+
+<!-- Fonte Google -->
+<link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet" />
+
+<!-- Font Awesome para ícones -->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" crossorigin="anonymous" />
+
+<style>
+  html {
+    scroll-behavior: smooth;
+  }
+  body {
+    font-family: 'Roboto', sans-serif;
+    margin: 0; padding: 0;
+    background-color: #000000;
+    color: #f0f0f0;
+  }
+  header {
+    background: linear-gradient(90deg, #1b1b1b, #333);
+    color: #fff;
+    padding: 70px 20px 40px;
+    text-align: center;
+  }
+  header h1 {
+    font-size: 2.8rem;
+    margin-bottom: 10px;
+  }
+  header p {
+    font-size: 1.3rem;
+    font-weight: 300;
+    color: #bbb;
+  }
+  nav {
+    background: #111;
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+  }
+  nav a {
+    color: #f0f0f0;
+    padding: 15px 22px;
+    font-weight: 700;
+    text-decoration: none;
+    transition: background 0.3s ease;
+    flex: 1 0 auto;
+    max-width: 160px;
+    text-align: center;
+  }
+  nav a:hover {
+    background: #333;
+  }
+  section {
+    max-width: 900px;
+    margin: 60px auto;
+    padding: 0 20px;
+  }
+  h2 {
+    color: #4caf50;
+    font-size: 2rem;
+    margin-bottom: 20px;
+    text-align: center;
+  }
+  .content {
+    line-height: 1.6;
+    font-size: 1.1rem;
+  }
+  .content p {
+    color: #ddd;
+  }
+  .content img {
+    width: 100%;
+    max-width: 800px;
+    margin: 25px auto;
+    display: block;
+    border-radius: 12px;
+    box-shadow: 0 3px 10px rgba(0,0,0,0.8);
+  }
+  ul {
+    list-style-type: none;
+    padding: 0;
+  }
+  ul li {
+    background: #222;
+    border-left: 6px solid #4caf50;
+    margin: 12px 0;
+    padding: 12px 18px;
+    border-radius: 6px;
+    font-weight: 500;
+    display: flex;
+    align-items: center;
+    color: #ddd;
+  }
+  ul li i {
+    margin-right: 12px;
+    color: #81c784;
+  }
+  footer {
+    background: #111;
+    color: #bbb;
+    text-align: center;
+    padding: 25px 10px;
+    margin-top: 50px;
+  }
+  .btn {
+    display: inline-block;
+    background: #4caf50;
+    color: white;
+    padding: 12px 25px;
+    border-radius: 6px;
+    text-decoration: none;
+    font-weight: 700;
+    transition: background 0.3s ease;
+  }
+  .btn:hover {
+    background: #1b5e20;
+  }
+  @media (max-width: 600px) {
+    nav a {
+      max-width: 100%;
+      flex: none;
+    }
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <h1>Entendendo o TDAH</h1>
+  <p>Informação, apoio e estratégias para lidar com o Transtorno de Déficit de Atenção e Hiperatividade</p>
+</header>
+
+<nav>
+  <a href="#sobre">Sobre</a>
+  <a href="#causas">Causas</a>
+  <a href="#sintomas">Sintomas</a>
+  <a href="#tratamento">Tratamento</a>
+  <a href="#dicas">Dicas</a>
+  <a href="#contato">Contato</a>
+</nav>
+
+<section id="sobre">
+  <h2>O que é TDAH?</h2>
+  <div class="content">
+    <p>O Transtorno de Déficit de Atenção e Hiperatividade (TDAH) é uma condição neurodesenvolvimental que afeta crianças e adultos. Caracteriza-se por sintomas de desatenção, hiperatividade e impulsividade, que podem interferir na vida pessoal, acadêmica e profissional.</p>
+    <img src="https://images.unsplash.com/photo-1573496777296-d39d04c21e53?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=80&w=1080" alt="Pessoa pensando" />
+  </div>
+</section>
+
+<section id="causas">
+  <h2>Causas</h2>
+  <div class="content">
+    <p>Embora a causa exata do TDAH não seja totalmente compreendida, pesquisas indicam que fatores genéticos e ambientais têm grande influência no desenvolvimento do transtorno.</p>
+    <ul>
+      <li><i class="fas fa-dna"></i>Fatores genéticos</li>
+      <li><i class="fas fa-brain"></i>Alterações no funcionamento cerebral</li>
+      <li><i class="fas fa-baby"></i>Exposição a substâncias tóxicas na gestação</li>
+      <li><i class="fas fa-smoking-ban"></i>Fumo e álcool durante a gravidez</li>
+      <li><i class="fas fa-virus"></i>Infecções e traumas cerebrais na infância</li>
+    </ul>
+    <img src="https://images.unsplash.com/photo-1504384308090-c894fdcc538d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=80&w=1080" alt="Cérebro e DNA" />
+  </div>
+</section>
+
+<section id="sintomas">
+  <h2>Sintomas</h2>
+  <div class="content">
+    <p>Os sintomas do TDAH podem variar entre indivíduos, mas geralmente envolvem dificuldades na atenção, impulsividade e, em alguns casos, hiperatividade.</p>
+    <ul>
+      <li><i class="fas fa-brain"></i>Dificuldade de concentração</li>
+      <li><i class="fas fa-bolt"></i>Impulsividade</li>
+      <li><i class="fas fa-running"></i>Hiperatividade</li>
+      <li><i class="fas fa-tasks"></i>Dificuldade em organizar tarefas</li>
+      <li><i class="fas fa-memory"></i>Esquecimento frequente</li>
+      <li><i class="fas fa-clock"></i>Dificuldade em seguir instruções</li>
+      <li><i class="fas fa-comments"></i>Problemas na comunicação social</li>
+    </ul>
+    <img src="https://images.unsplash.com/photo-1587614382346-4ec0328f50a2?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=80&w=1080" alt="Pessoa distraída" />
+  </div>
+</section>
+
+<section id="tratamento">
+  <h2>Tratamento</h2>
+  <div class="content">
+    <p>O tratamento do TDAH é multidisciplinar, envolvendo estratégias médicas, psicológicas e educacionais para melhorar a qualidade de vida do paciente.</p>
+    <ul>
+      <li><i class="fas fa-pills"></i>Medicação prescrita por médico</li>
+      <li><i class="fas fa-user-astronaut"></i>Terapia comportamental e psicoterapia</li>
+      <li><i class="fas fa-school"></i>Orientação escolar e familiar</li>
+      <li><i class="fas fa-cogs"></i>Adaptação do ambiente de estudo e trabalho</li>
+      <li><i class="fas fa-heart"></i>Atividades físicas regulares</li>
+    </ul>
+    <img src="https://images.unsplash.com/photo-1556741533-f6acd647d2fb?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=80&w=1080" alt="Sessão de terapia" />
+  </div>
+</section>
+
+<section id="dicas">
+  <h2>Dicas para o dia a dia</h2>
+  <div class="content">
+    <ul>
+      <li><i class="fas fa-list"></i>Utilize listas de tarefas para organizar o dia</li>
+      <li><i class="fas fa-clock"></i>Estabeleça horários e rotinas</li>
+      <li><i class="fas fa-dumbbell"></i>Pratique exercícios físicos regularmente</li>
+      <li><i class="fas fa-lightbulb"></i>Crie um ambiente tranquilo para estudo e trabalho</li>
+      <li><i class="fas fa-hands-helping"></i>Busque apoio profissional e familiar</li>
+      <li><i class="fas fa-spa"></i>Cuide da saúde mental e faça pausas</li>
+    </ul>
+    <img src="https://images.unsplash.com/photo-1506744038136-46273834b3fb?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=80&w=1080" alt="Pessoa organizando tarefas" />
+  </div>
+</section>
+
+<section id="contato">
+  <h2></h2>
+  <div class="content">
+    <p></p>
+    <p></a></p>
+    <p></p>
+  </div>
+</section>
+
+<footer>
+  <p>© 2025 TDAH Informação e Apoio - Todos os direitos reservados</p>
+</footer>
+
+</body>
+</html>
